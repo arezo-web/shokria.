@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web-project</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+     <link rel="stylesheet" href="main.css" />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/alpinejs@3.15.0/dist/cdn.min.js"
+    ></script>
+    <!-- moved .intro styles into css/main.css -->
+  </head>
+  <body>
+    <!-- Header -->
+    <header
+      x-data="{navShow:false}"
+      @scroll.window="navShow=window.scrollY > 100 ? true: false"
+    >
+      <nav
+        class="header navbar navbar-expand-sm navbar-light fixed-top"
+        :class="{'header-scrolled': navShow}"
+      >
+        <div class="ffeom container">
+          <a class="navbar-brand cafe-text1" href="javascript:void(0) ">Libaray</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mynavbar"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="javascript:void(0)">صحفه اصلی</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  >محصولات</a
+                >
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">خدمات ما</a></li>
+                  <li><a class="dropdown-item" href="#">پروفایل</a></li>
+                  <li><a class="dropdown-item" href="#">صحفات اجتماعی</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="javascript:void(0)">درباره ما</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="javascript:void(0)">تماس با ما</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Intro -->
+    <section class="intro d-flex align-items-center">
+     <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h3 class="fw-bold heading-3 text-center text-lg-end "> <i class="fa fa-book-open"></i> <span class="cafe-text">Britain Libaray</span> <span class="text-white"> – بزرگ‌ترین کتابخانه جهان، «کتابخانه بریتانیا» است</span> </h3>
+          <h5 class="text muted mt-3 text-center text-lg-end"> <small class="text-white">یکی از جاذبه های شهر لندن که مورد توجه فرهنگ دوستان می باشد، کتابخانه بریتانیا است که یک کتابخانه ملی در کشور انگلستان (شهر لندن) می باشد. کتابخانه ای که بزرگترین کتابخانه کشور انگلستان و یکی از بزرگترین کتابخانه های قاره اروپا به شمار می رود. در این کتابخانه احتمالا بین 170 تا 200 میلیون آیتم از همه کشورهای جهان وجود دارد. این کتابخانه یک کتابخانه تحقیقاتی اصلی نیز به شمار می رود که آیتم های آن به زبان های مختلف وجود دارد. </small></h5>
+          <button class="btn coffee-btn mt-3"> معلومات بیشتر </button>
+        </div>
+        <div class="col-lg-6 mt-5 mt-lg-0">
+          <img class="img-fluid img-border" src="pexels-mikhail-nilov-8390504.jpg" alt="">
+
+        </div>
+      </div>
+     </div>
+    </section>
+    <!-- About -->
+      <section class="py-5">
+     <div class="container">
+      <div class="row gx-0 gy-5  align-items-center">
+        <div class="col-lg-6">
+        <div class="booodrrr content">
+              <h4 class="fw-bold heading-3 text-center text-lg-end"> <span> information</span> – هدف کتابخانه بریتانیا</h4>
+          <h4 class="text-muted">“دسترسی همگانی به اطلاعات و میراث فرهنگی، علمی و معنوی بدون محدودیت زمانی و مکانی، هدف کتابخانة بریتانیاست.!” </h4>
+                  <h5 class="text muted mt-3 text-center text-lg-end"> <small> یکی از مهمترین و بزرگترین کتابخانه‌های جهان که به عنوان کتابخانه ملی انگلستان نیز شناخته می‌شود، کتابخانه بریتانیاست. طبق قانون واسپاری، کتابخانه بریتانیا از تمام انتشارات انگلستان و ایرلند یک نسخه دریافت می‌کند. مجموعه این کتابخانه مهم دنیا شامل حدود 150 میلیون مواد کتابخانه‌ای و بیش از 400 زبان در دنیاست. مطابق با آمارهای ارائه شده، سالانه حدود 3 میلیون مواد جدید به مجموعه قبلی کتابخانه اضافه می‌گردد و فراهم‌آوری و گرد‌آوری نسخ خطی، روزنامه‌ها، مجله‌ها، عکسها، نوشته‌های موسیقی و پروانه‌های ثبت اختراع در آن صورت می‌گیرد. آرشیو ملی صدای این کتابخانه شامل نوارهای صوتی قدیم و جدیدترین رسانه‌های موسیقی و دیسک است. وجود 8 میلیون مهر مهم در این کتابخانه، عظمت آن را نشان می‌دهد. تعداد استفاده‌کنندگان این کتابخانه به طور روزانه 16 هزار نفر می‌باشد..  </small></h5>
+          <button class="btn coffee-btn1 mt-3"> مینو ما</button>
+        </div>
+        </div>
+        <div class="col-lg-6 ">
+          <div class="img-border2">
+            <img class="img-fluid img-border1 w-100 " src="pexels-mdsnmdsnmdsn-192928.jpg" alt="">
+          </div>
+
+        </div>
+      </div>
+     </div>
+    </section>
+    <!-- values -->
+     <section class="py-5">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-12 text-center">
+            <h2 class="fw-bold"><span class="cafe-text"> Britain Libaray</span></h2>
+            <p class="text-muted"> هم دنیا شامل حدود 150 میلیون مواد کتابخانه‌ای و بیش از 400  </p>
+
+          </div>
+        </div>
+        <div class="row  align-items-center">
+                    <div class="col-md-4">
+                      <div class="card ">
+              <img class="pho" src="pexels-mikhail-nilov-8391472.jpg" alt="icon">
+              <h3>ویژگی‌ها</h3>
+              <p>هم دنیا شامل حدود 150 میلیون مواد کتابخانه‌ای و بیش از 400 </p>
+              <button class="btn coffee-btn1 text-white">بیشتر بدانید</button>
+            </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="card">
+              <img class="pho" src="pexels-suzyhazelwood-1122870.jpg" alt="icon">
+              <h3>ویژگی‌ها</h3>
+              <p>هم دنیا شامل حدود 150 میلیون مواد کتابخانه‌ای و بیش از 400 </p>
+              <button class="btn coffee-btn1 text-light">بیشتر بدانید</button>
+            </div>
+                    </div>
+                    <div class="col-md-4">
+                      <div class="card">
+              <img class="pho" src="p4.jpg" alt="icon" style="height: 150px;">
+              <h3>ویژگی‌ها</h3>
+              <p>هم دنیا شامل حدود 150 میلیون مواد کتابخانه‌ای و بیش از 400 </p>
+              <button class="btn coffee-btn1 text-light">بیشتر بدانید</button>
+            </div>
+                    </div>
+                  
+
+        </div>
+      </div>
+
+
+     </section>
+     <!-- Counts -->
+     <section class="counts py-5">
+
+  <div class="container">
+    <div class="row gy-3">
+      <div class="col-md-6 col-lg-3">
+        <div class="shadow p-3 d-flex align-items-center justify-content-center">
+          <i class="fa fa-smile me-3 blue mx-3"></i>
+          <div>
+            <span class="fw-bold fs-4 text-primary purecounter" data-purecounter-start="300"
+              data-purecounter-end="1006"> 89%</span>
+            <p>لورم ایپسون متن ساختگی</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="shadow p-3 d-flex align-items-center justify-content-center">
+          <i class="fa fa-file me-3 mx-3 blue"></i>
+          <div>
+            <span class="fw-bold fs-4 text-primary purecounter" data-purecounter-start="300"
+              data-purecounter-end="1006"> 589</span>
+            <p> لورم ایپسون متن ساختگی  </p>
+          </div>
+        </div>
+ 
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="shadow p-3 d-flex align-items-center justify-content-center">
+          <i class="fa fa-download me-3 blue mx-3"></i>
+          <div>
+            <span class="fw-bold fs-4 text-primary purecounter" data-purecounter-start="300"
+              data-purecounter-end="1006"> 885</span>
+            <p>لورم ایپسون متن ساختگی</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="shadow p-3 d-flex align-items-center justify-content-center">
+          <i class="fa fa-users me-3 blue mx-3"></i>
+          <div>
+            <span class="fw-bold fs-3 text-primary purecounter" data-purecounter-start="300"
+              data-purecounter-end="1006"> 793</span>
+            <p>لورم ایپسون متن ساختگی</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+
+
+<!-- features -->
+
+
+<section class="features py-5">
+  <div class="container">
+    <div class="row">
+      <h4 class="mb-5 ">لورم ایپسون متن ساختگی</h4>
+    </div>
+    <div class="row align-items-center">
+      <div class="col-lg-4 my-4">
+        <img class="img-fluid" src="pexels-pramodtiwari-13288524.jpg" alt="">
+      </div>
+      <div class="col-lg-8">
+        <div class="row gy-3">
+            <div class="col-md-6">
+                <div class="d-flex">
+                    <i class="fa fa-download me-3"></i>
+                    <div class="pe-3">
+                        <h5>لورم ایپسون متن ساختگی</h5>
+                        <p class="text-muted">
+                            لورم ایپسون متن ساختگی : کتاب قشنگ است . من مکتب میروم
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+<div class="col-md-6">
+                <div class="d-flex">
+                    <i class="fa fa-home me-3"></i>
+                    <div class="pe-3">
+                        <h5>لورم ایپسون متن ساختگی</h5>
+                        <p class="text-muted">
+                            لورم ایپسون متن ساختگی : کتاب قشنگ است . من مکتب میروم
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="d-flex">
+                    <i class="fa fa-users me-3"></i>
+                    <div class="pe-3">
+                        <h5>لورم ایپسون متن ساختگی</h5>
+                        <p class="text-muted">
+                            لورم ایپسون متن ساختگی : کتاب قشنگ است . من مکتب میروم
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="d-flex">
+                    <i class="fa fa-book-open me-3"></i>
+                    <div class="pe-3">
+                        <h5>لورم ایپسون متن ساختگی</h5>
+                        <p class="text-muted">
+                            لورم ایپسون متن ساختگی : کتاب قشنگ است . من مکتب میروم
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="d-flex">
+                    <i class="fa fa-folder me-3"></i>
+                    <div class="pe-3">
+                        <h5>لورم ایپسون متن ساختگی</h5>
+                        <p class="text-muted">
+                            لورم ایپسون متن ساختگی : کتاب قشنگ است . من مکتب میروم
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="d-flex">
+                    <i class="fa fa-smile me-3"></i>
+                    <div class="pe-3">
+                        <h5>لورم ایپسون متن ساختگی</h5>
+                        <p class="text-muted">
+                            لورم ایپسون متن ساختگی : کتاب قشنگ است . من مکتب میروم
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Services -->
+
+
+<section class="Services py-5">
+    <div class="container">
+        <div class="row">
+            <h2 class="fw-bold">لورم ایپسون</h2>
+            <p>لورم ایپسون متن ساخیگی </p>
+        </div>
+        <div class="row gy-3">
+            <div class="col-md-6 col-lg-4">
+                <div class="service-box bluo">
+                     <i class="fa fa-comment"></i>
+                <h3 class="fw-bold mt-3"> لندن بدانیدی</h3>
+                <p>لورم ایپسوم متن ساختگی کتاب من زیبا است سوخت تو بگیره</p>
+                <a class="read-more mt-5" href="#">
+                    <span>مشاهده بیشتر</span>
+                    <i class="fa fa-file"></i>
+
+                </a>
+                </div>
+               
+
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="service-box orange">
+                     <i class="fa fa-comment"></i>
+                <h3 class="fw-bold mt-3"> لندن بدانیدی</h3>
+                <p>لورم ایپسوم متن ساختگی کتاب من زیبا است سوخت تو بگیره</p>
+                <a class="read-more mt-5" href="#">
+                    <span>مشاهده بیشتر</span>
+                    <i class="fa fa-file"></i>
+
+                </a>
+                </div>
+               
+
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="service-box green">
+                     <i class="fa fa-comment"></i>
+                <h3 class="fw-bold mt-3"> لندن بدانیدی</h3>
+                <p>لورم ایپسوم متن ساختگی کتاب من زیبا است سوخت تو بگیره</p>
+                <a class="read-more mt-5" href="#">
+                    <span>مشاهده بیشتر</span>
+                    <i class="fa fa-file"></i>
+
+                </a>
+                </div>
+               
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- pricing -->
+
+
+<section class="Services py-5">
+    <div class="container">
+        <div class="row">
+            <h2 class="fw-bold">قیمت ها </h2>
+            <p>لورم ایپسون متن ساخیگی </p>
+        </div>
+        <div class="row text-center">
+            <div class="col-md-6 col-lg-3">
+                <div class="card shadow">
+                    <div class="card-body">
+                 <h4 class=" fw-bold" style="color: aqua;">بریتانیاست</h4>
+                 <div> 0 <sup> تومال</sup> /ماه </div>
+                 <img src="OIP (3).webp" class="img-fluid p-4" alt="" >  
+                     
+                 <ul class=" list-unstyled">
+                        <li class=" my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" my-2">دریافت نوشته‌های</li>
+                        <li class=" text-muted text-decoration-line-through my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" text-muted text-decoration-line-through">دریافت نوشته‌های تحقیقاتی</li>
+                       
+                     </ul>
+                    <button class="btn coffee-btn1 text-light">بیشتر بدانید</button>  
+                    </div>
+                   
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card shadow">
+                    <div class="card-body">
+                 <h4 class=" fw-bold" style="color: aqua;">بریتانیاست</h4>
+                 <div> 0 <sup> تومال</sup> /ماه </div>
+                 <img src="OIP (3).webp" class="img-fluid p-4" alt="" >  
+                     
+                 <ul class=" list-unstyled">
+                        <li class=" my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" my-2">دریافت نوشته‌های</li>
+                        <li class=" text-muted text-decoration-line-through my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" text-muted text-decoration-line-through">دریافت نوشته‌های تحقیقاتی</li>
+                       
+                     </ul>
+                      <button class="btn coffee-btn1 text-light">بیشتر بدانید</button> 
+                    </div>
+                   
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card shadow">
+                    <div class="card-body">
+                 <h4 class=" fw-bold" style="color: aqua;">بریتانیاست</h4>
+                 <div> 0 <sup> تومال</sup> /ماه </div>
+                 <img src="OIP (3).webp" class="img-fluid p-4" alt="" >  
+                     
+                 <ul class=" list-unstyled">
+                        <li class=" my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" my-2">دریافت نوشته‌های</li>
+                        <li class=" text-muted text-decoration-line-through my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" text-muted text-decoration-line-through">دریافت نوشته‌های تحقیقاتی</li>
+                       
+                     </ul>
+                      <button class="btn coffee-btn1 text-light">بیشتر بدانید</button>  
+                    </div>
+                   
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card shadow">
+                    <div class="card-body">
+                 <h4 class=" fw-bold" style="color: aqua;">بریتانیاست</h4>
+                 <div> 0 <sup> تومال</sup> /ماه </div>
+                 <img src="OIP (3).webp" class="img-fluid p-4" alt="" >  
+                     
+                 <ul class=" list-unstyled">
+                        <li class=" my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" my-2">دریافت نوشته‌های</li>
+                        <li class=" text-muted text-decoration-line-through my-2">دریافت نوشته‌های تحقیقاتی</li>
+                        <li class=" text-muted text-decoration-line-through">دریافت نوشته‌های تحقیقاتی</li>
+                       
+                     </ul>
+                      <button class="btn coffee-btn1 text-light">بیشتر بدانید</button> 
+                    </div>
+                   
+                </div>
+            </div>
+          
+        </div>
+         </div>
+        </section>
+
+   
+
+        
+        <!-- contact -->
+          <section class=" contact py-5">
+            <div class="container">
+
+                <div class="row text-center mb-4">
+                    <h2 class="fw-bold"> لندن مختلف</h2>
+
+                </div>
+                <div class="row gy-3">
+                    <div class="col-lg-6">
+                        <div class="row gy-4">
+  <div class="col-md-6">
+                            <div class="info-box py-5">
+                              <i class=" fa fa-map"></i>
+                              <h5 class="fw-bold mb-3 text-dark">آدرس</h5>  
+                             <p>  لورم ایپسون</p>
+                             <br>
+                             <p>  لورم ایپسون متن ساختگی</p>
+                            </div>
+                          </div>  
+  <div class="col-md-6">
+                            <div class="info-box py-5">
+                              <i class=" fa fa-phone"></i>
+                              <h5 class="fw-bold mb-3">شماره تماس</h5>  
+                             <p>+93721553879</p>
+                             <br>
+                             <p>+93721553879</p>
+                            </div>
+                          </div>  
+  <div class="col-md-6">
+                            <div class="info-box py-5">
+                              <i class=" fa fa-comments"></i>
+                              <h5 class="fw-bold mb-3">ایمیل</h5>  
+                             <p>  min_yungi@email.com</p>
+                             <br>
+                             <p>  jimin@email.com</p>
+                            </div>
+                          </div>  
+  <div class="col-md-6">
+                            <div class="info-box py-5">
+                              <i class=" fa fa-clock"></i>
+                              <h5 class="fw-bold mb-3">پشتیبانی</h5>  
+                             <p>شنبه الی پنج شنبه</p>
+                             <br>
+                             <p>05:00 - 09:00</p>
+                            </div>
+                          </div>  
+                         
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+
+                         <form action="#" class="contact-form">
+                      <div class="row gy-4">
+                          <div class="col-md-6">
+                          <label class="form-label">نام</label>  
+                          <input class="form-control" type="text">
+                        </div>
+                          <div class="col-md-6">
+                          <label class="form-label">ایمیل</label>  
+                          <input class="form-control" type="email">
+                        </div>
+                          <div class="col-md-12">
+                          <label class="form-label">موضوع</label>  
+                          <input class="form-control" type="email">
+                        </div>
+                          <div class="col-md-12">
+                          <label class="form-label">متن پیام</label>  
+                          <textarea class="form-control h-50" rows="2"></textarea>
+                        </div>
+
+                        <div class=" col-md-12">
+                        <button class="bbtan btn"> ارسال پیام</button>
+                        </div>
+                      </div>
+                       
+                    </form>
+                </div>
+                     
+                   
+                </div>
+
+            </div>
+
+         </section> 
+
+
+
+<!-- footer -->
+
+
+<footer class="footter">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-5">
+                <h3 class="fw-bold">webprog.io</h3>
+             <p>مطابق زبان ما یک یک لندن اجتماعی</p>
+             <div class="social-link">
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a class="mx-2" href="#"><i class="fab fa-chrome"></i></a>
+                <a href="#"><i class="fab fa-google"></i></a>
+                <a class="mx-2" href="#"><i class="fab fa-pinterest"></i></a>
+             </div>
+            </div>
+            <div class="col-lg-2 offset-lg-1">
+              <h5>مجموعه</h5>
+            <hr class="bg-primary">
+            <ul class=" list-unstyled footer-links">
+              <li> <a href="#"> <i class="fa fa-book-open"></i> معلومات </a> 
+              <li> <i class="fa fa-book-open"></i>  <a href="#"></a></i> معلومات </a></li>
+              <li> <i class="fa fa-book-open"></i>  <a href="#"></a></i> معلومات </a></li>
+              <li> <i class="fa fa-book-open"></i>  <a href="#"></a></i> معلومات </a></li>
+              <li> <i class="fa fa-book-open"></i>  <a href="#"></a></i> معلومات </a></li>
+              </li>
+            </ul>
+            </div>
+            <div class="col-lg-2 col-6">
+              <h5>مجموعه</h5>
+            <hr class="bg-primary">
+            <ul class=" list-unstyled footer-links">
+              <li> <a href="#"> <i class="fa fa-book-open"></i> معلومات </a> 
+              <li> <i class="fa fa-book-open"></i>  <a href="#"></a></i> معلومات </a></li>
+              <li> <i class="fa fa-book-open"></i>  <a href="#"></a></i> معلومات </a></li>
+              <li> <i class="fa fa-book-open"></i>  <a href="#"></a></i> معلومات </a></li>
+              <li> <i class="fa fa-book-open"></i>  <a href="#"></a></i> معلومات </a></li>
+              </li>
+            </ul>
+            </div>
+            <div class="col-lg-2 col-md-12">
+              <h5>مجموعه</h5>
+            <hr class="bg-primary">
+            <ul class=" list-unstyled footer-links">
+              <li> <a href="#"> <i class="fa fa-book-open"></i> معلومات </a> 
+              <li> <i class="fa fa-book-open"></i>  <a href="#"></a></i> معلومات </a></li>
+              <li> <i class="fa fa-book-open"></i>  <a href="#"></a></i> معلومات </a></li>
+              
+              </li>
+            </ul>
+            </div>
+            
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- <h4 class="fw-bold" style="color: aqua;">پلن رایگان</h4>
+                        <div> 0 <sup>افغانی</sup> / در ماه</div>
+                         <img src="pexels-suzyhazelwood-1122870.jpg" class="img-fluid p-4" alt="">
+                         <ul class="list-unstyled">
+                            <li class="my-2">لورم ایپسون متن</li>
+                            <li class="my-2">اجتماعی بریتانیا</li>
+                            <li class="my-2">لورم ایپسون</li>
+                            <li class="text-muted"><s>تحقیقاتی</s></li>
+                            <li class="text-muted"> <s>معلومات درباره ما</s></li>
+                         </ul> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="bootstrap-5.0.2-dist/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
